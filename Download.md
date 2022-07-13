@@ -1,0 +1,1 @@
+You can download it in https://www.curseforge.com/minecraft/mc-mods/amethyst-craft-armor-and-weapons-update or https://github.com/TLStudio2019/Amethyst-Craft/releases/tag/Amethyst-Craft
